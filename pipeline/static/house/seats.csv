@@ -210,7 +210,7 @@ MS,3,MS-03,Michael Chiaradio,Michael Guest,1,1,R,Michael Guest,R_inc,0,0,0,0,0,0
 MS,4,MS-04,Jeffrey Hulum III,Mike Ezell,1,1,R,Mike Ezell,R_inc,0,0,0,0,0,0,0,0,0,,0,0,0,
 MT,1,MT-01,Sam Forstag,Aaron Flint,1,1,R,Ryan Zinke,open,0,0,1,1,1,0,1,0,38,box,0,0,0,bluedog_endorsed: Wikipedia Blue Dog page/Wikipedia state page; cpcpac_endorsed: Wikipedia state page; ourrev_endorsed: Wikipedia state page; sanders_endorsed: Ballotpedia/Wikipedia state page
 MT,2,MT-02,Brian Miller,Troy Downing,1,1,R,Troy Downing,R_inc,0,0,0,0,0,0,0,0,0,,0,0,0,
-NC,1,NC-01,Don Davis,Laurie Buckhout,1,1,D,Don Davis,D_inc,0,0,0,0,0,0,0,0,18,box,1,1,0,
+NC,1,NC-01,Don Davis,Laurie Buckhout,1,1,D,Don Davis,D_inc,0,0,0,0,0,0,0,0,18,box,0,1,0,
 NC,2,NC-02,Deborah Ross,Eugene Douglass,1,1,D,Deborah Ross,D_inc,0,0,0,0,0,0,0,0,16,box,0,1,0,
 NC,3,NC-03,Raymond Smith Jr.,Greg Murphy,1,1,R,Greg Murphy,R_inc,0,0,0,0,0,1,0,0,10,box,0,0,0,newdem_endorsed: Wikipedia state page/newdem_action_fund_candidates.txt
 NC,4,NC-04,Valerie Foushee,Max Ganorkar,1,1,D,Valerie Foushee,D_inc,0,0,0,0,1,0,0,0,47,box,1,1,0,cpcpac_endorsed: Wikipedia state page
@@ -246,7 +246,7 @@ NM,2,NM-02,Gabe Vasquez,Greg Cunningham,1,1,D,Gabe Vasquez,D_inc,0,0,0,0,0,0,0,0
 NM,3,NM-03,Teresa Leger Fernández,Martin Zamora,1,1,D,Teresa Leger Fernandez,D_inc,0,0,0,0,0,0,0,0,8,box,1,0,0,
 NV,1,NV-01,Dina Titus,Carrie Buck,1,1,D,Dina Titus,D_inc,0,0,0,0,0,0,0,0,16,box,0,0,0,
 NV,2,NV-02,Teresa Benitez-Thompson,David Flippo,1,1,R,Mark Amodei,open,0,0,0,0,0,1,0,0,15,box,0,0,0,newdem_endorsed: Wikipedia state page/newdem_action_fund_candidates.txt
-NV,3,NV-03,Susie Lee,Martin O'Donnell,1,1,D,Susie Lee,D_inc,1,0,0,0,0,0,0,0,17,box,1,1,0,jd_endorsed: Wikipedia Justice Democrats page
+NV,3,NV-03,Susie Lee,Martin O'Donnell,1,1,D,Susie Lee,D_inc,0,0,0,0,0,0,0,0,17,box,0,1,0,
 NV,4,NV-04,Steven Horsford,Cody Whipple,1,1,D,Steven Horsford,D_inc,0,0,0,0,0,0,0,0,14,box,1,1,0,
 NY,1,NY-01,Chris Gallant,Nick LaLota,1,1,R,Nick LaLota,R_inc,0,0,0,0,0,0,0,0,0,,0,0,0,
 NY,2,NY-02,Patrick Halpin,Andrew Garbarino,1,1,R,Andrew Garbarino,R_inc,0,0,0,0,0,0,0,0,0,,0,0,0,
@@ -310,7 +310,7 @@ PA,8,PA-08,Paige Cognetti,Rob Bresnahan,1,1,R,Rob Bresnahan,R_inc,0,0,0,0,0,1,0,
 PA,9,PA-09,Rachel Wallace,Dan Meuser,1,1,R,Dan Meuser,R_inc,0,0,0,0,0,0,0,0,8,box,0,0,0,
 PA,10,PA-10,Janelle Stelson,Scott Perry,1,1,R,Scott Perry,R_inc,0,0,0,0,0,1,0,1,30,box,0,0,0,newdem_endorsed: Wikipedia state page/newdem_action_fund_candidates.txt; welcome_endorsed: Wikipedia state page/welcomepac_2026.txt
 PA,11,PA-11,Nancy Mannion,Lloyd Smucker,1,1,R,Lloyd Smucker,R_inc,0,0,0,0,0,0,0,0,2,box,0,0,0,
-PA,12,PA-12,Summer Lee,James Hayes,1,1,D,Summer Lee,D_inc,1,0,0,1,0,0,0,0,10,box,1,1,0,jd_endorsed: Wikipedia Justice Democrats page/Wikipedia state page; ourrev_endorsed: Ballotpedia
+PA,12,PA-12,Summer Lee,James Hayes,1,1,D,Summer Lee,D_inc,1,0,0,1,0,0,0,0,10,box,1,0,0,jd_endorsed: Wikipedia Justice Democrats page/Wikipedia state page; ourrev_endorsed: Ballotpedia
 PA,13,PA-13,Beth Farnham,John Joyce,1,1,R,John Joyce,R_inc,0,0,0,0,0,0,0,0,2,box,0,0,0,
 PA,14,PA-14,Alan Bradstock,Guy Reschenthaler,1,1,R,Guy Reschenthaler,R_inc,0,0,0,0,0,0,0,0,1,box,0,0,0,
 PA,15,PA-15,Ray Bilger,Glenn Thompson,1,1,R,Glenn Thompson,R_inc,0,0,0,0,0,0,0,0,1,box,0,0,0,

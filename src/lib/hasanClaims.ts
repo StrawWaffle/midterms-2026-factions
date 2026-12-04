@@ -40,7 +40,7 @@ export const CLAIMS: Claim[] = [
     ],
     see: [
       { label: 'Statewide results', anchor: 'statewide' },
-      { label: 'Every estimate in one place', anchor: 'estimates' },
+      { label: 'All the estimates, side by side', anchor: 'estimates' },
     ],
   },
   {
@@ -52,14 +52,14 @@ export const CLAIMS: Claim[] = [
     quote: `But it is complete and utter bullshit. Just totally out of context, cherry-picked numbers, and ridiculous comparisons dressed up as some sort of hard scientific evidence of clear moderates. But the truth is, neither progressives nor progressive policies were the losers of these midterms. That's just nonsense. It's motivated reasoning of the highest order. And so, it's time for a debunking. Eight reasons why the so-called moderates are wrong about their overperformance in these midterms, wrong about progressive underperformance. Eight rather important things they conveniently leave out of their charts and graphs.`,
     claim: `The underperformance case is cherry-picked; moderates are wrong about their overperformance and about progressive underperformance.`,
     verdict: 'Opinion',
-    summary: `This is his thesis, a judgement rather than a checkable fact. The progressives in contested Senate races all won, and Medicare for All polled at a record 66%. But the careful measurements still find moderates ran a little ahead, about 3 points in Jain's estimate, so "wrong about progressive underperformance" goes further than the evidence. "Progressives were not the losers" is defensible; "progressives did as well as moderates" is not.`,
+    summary: `This is his thesis, a judgement rather than a checkable fact. The progressives in the three competitive Senate races all won, and Medicare for All polled at 66%. Statewide, the careful measurements find moderates ran a few points ahead; in the House no clear gap shows up. So "wrong about progressive underperformance" goes too far for Senate races but holds up reasonably well for the House.`,
     evidence: [
-      `Maine: Jackson 53.1%, Collins 46.8% (<a href="https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Maine">Wikipedia</a>)`,
+      `Maine: Jackson 52.8%, Collins 47.1% (<a href="https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Maine">Wikipedia</a>)`,
       `KFF, Sept 2026: "two-thirds of the public (66%) say they favor Medicare-for-all" (<a href="https://www.kff.org/public-opinion/kff-health-tracking-poll-health-care-issues-in-the-lead-up-to-the-2026-midterm-election/">KFF</a>)`,
       `Jain: Blue Dogs did "a little over 3 points better than the progressives" (<a href="https://www.theargumentmag.com/p/do-moderates-still-have-an-electability">The Argument</a>)`,
     ],
     see: [
-      { label: 'Every estimate in one place', anchor: 'estimates' },
+      { label: 'All the estimates, side by side', anchor: 'estimates' },
       { label: 'Estimates chart', anchor: 'fig-forest' },
     ],
   },
@@ -71,14 +71,14 @@ export const CLAIMS: Claim[] = [
     theme: 'opponents',
     quote: `These overperformance, underperformance scores, percentages, don't account for who Democrats are running against. You'd think that'd be kind of relevant, right? The quality of the Republican that the Democrat has to beat.`,
     claim: `The over- and underperformance scores ignore how strong each Democrat's Republican opponent was.`,
-    verdict: 'Partly true',
-    summary: `Partly right. Most headline measures don't adjust for the opponent. Split Ticket's WAR scores the whole matchup, so a weak Paxton lifts Talarico's number and a strong Collins drags down Jackson's. On that measure Jain's published estimate puts moderates a little over 3 points ahead. But the critics didn't ignore the point: Jonathan Chait answered it directly for Collins. This page's regression, which does control for opponent quality, gives about 6 points, one fragile estimate in a range that the estimates section sets out.`,
+    verdict: 'Mostly true',
+    summary: `He is right that the headline scores don't adjust for the opponent. Split Ticket's WAR scores the whole matchup, so a weak Paxton lifts Talarico's number and a strong Collins drags down Jackson's. Some critics did take up the point: Jonathan Chait answered it directly for Collins. The main article's statewide regression, which does control for opponent quality, still puts progressives about 6 points behind, on six nominees, and the estimate is fragile.`,
     evidence: [
       `Jain on WAR: it "tells you how strong or weak a candidate was relative to a race where a generic Democrat squares off against a generic Republican"; Blue Dogs did "a little over 3 points better than the progressives." (<a href="https://www.theargumentmag.com/p/do-moderates-still-have-an-electability">The Argument</a>)`,
       `Chait: "Of course Collins is the most formidable Republican. The reason is that she has built a reputation as a moderate, the value of which is the entire issue of contention." (<a href="https://archive.ph/20261112201741/https://www.theatlantic.com/ideas/2026/11/moderates-midterms-success-progressives/689371/">The Atlantic, archived</a>)`,
     ],
     see: [
-      { label: 'Every estimate in one place', anchor: 'estimates' },
+      { label: 'All the estimates, side by side', anchor: 'estimates' },
       { label: 'Estimates chart', anchor: 'fig-forest' },
     ],
   },
@@ -91,7 +91,7 @@ export const CLAIMS: Claim[] = [
     quote: `The progressives in these midterms just happen to be facing off against the most popular, hardest-to-beat Republicans. Progressive Troy Jackson was up against fake moderate Susan Collins, who had held on to Maine for five straight elections over 30 years and couldn't be defeated by a moderate Democratic candidate even in 2020 when Biden won Maine by nearly 10 points in the presidential. Jackson beat her. Progressive Abdul El-Sayed was up against Mike Rogers, who cosplayed as a moderate Republican and pretended not to be MAGA. Progressive Peggy Flanagan was up against Michele Tafoya, a very popular former TV sports reporter.`,
     claim: `Jackson, El-Sayed and Flanagan faced the most popular, hardest-to-beat Republicans.`,
     verdict: 'Partly true',
-    summary: `True for Collins, not for the other two. Collins won 5 straight races, beat Sara Gideon by 8.6 points in 2020 while Biden carried Maine by about 9, and lost to Jackson. In Hasan's favor, Rogers was no pushover: he narrowly lost Michigan's 2024 Senate race. But in 2026 he was underwater, about as unpopular as Roger Marshall, whom Hasan calls "super unpopular" in the next breath. Tafoya's ratings were roughly even, not "very popular." Whether Rogers was a fake moderate is opinion, but voters didn't see him as one: more called him too conservative than too liberal.`,
+    summary: `True for Collins, not for the other two. Collins won 5 straight races, beat Sara Gideon by 8.6 points in 2020 while Biden carried Maine by about 9, and lost to Jackson. In Hasan's favor, Rogers was no pushover: he narrowly lost Michigan's 2024 Senate race. But in 2026 he was underwater, 8 points in one poll. Tafoya's ratings were roughly even, not "very popular." Whether Rogers was a fake moderate is opinion, but voters didn't see him as one: more called him too conservative than too liberal.`,
     evidence: [
       `2020: "Collins unexpectedly defeated Gideon by 8.6 points… Collins outperformed Republican President Donald Trump, who lost the state to Democratic nominee Joe Biden by more than nine percent." (<a href="https://en.wikipedia.org/wiki/2020_United_States_Senate_election_in_Maine">Wikipedia</a>)`,
       `Rogers narrowly lost the 2024 Michigan Senate race (<a href="https://en.wikipedia.org/wiki/2024_United_States_Senate_election_in_Michigan">Wikipedia</a>)`,
@@ -113,12 +113,13 @@ export const CLAIMS: Claim[] = [
     quote: `James Talarico pulled off an amazing historic win in Texas, no doubt about that. But let's also be clear. He was up against one of the worst, least popular Republicans in America, the corrupt Ken Paxton. And yeah, Adam Hamilton pulled off an astonishing historic victory for the Dems in Kansas. But he faced off against the super unpopular and scandal-plagued Republican incumbent, Roger Marshall.`,
     claim: `Talarico and Hamilton won historic races against weak, scandal-hit Republicans.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. Both wins are historic: Talarico is the first Democrat to win a Texas Senate race since 1988, and Hamilton the first in Kansas since 1932. Paxton was clearly unpopular. "Corrupt" is a judgement: he was impeached and acquitted, and his securities-fraud charges were dropped without an admission of wrongdoing. Marshall's lawsuits against patients are real, but "super unpopular" overstates polls that had him 2 to 7 points underwater, about the same as Rogers.`,
+    summary: `Both wins are historic: Talarico is the first Democrat to win a Texas Senate race since 1988, and Hamilton the first in Kansas since 1932. Paxton was clearly unpopular. "Corrupt" is a judgement: he was impeached and acquitted, and his securities-fraud charges were dropped without an admission of wrongdoing. Marshall's lawsuits against patients are real, and his approval fell to 26% in Fort Hays State's Kansas Speaks survey, down from 34% the year before. Polls of the race itself had him only 2 to 7 points underwater, so "super unpopular" fits the approval number better than the race polls.`,
     evidence: [
       `"Talarico is the first Democrat to win a Senate election in Texas since 1988." (<a href="https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Texas">Wikipedia</a>)`,
       `"Hamilton is the first Democrat to win a Senate race in Kansas since 1932." (<a href="https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Kansas">Wikipedia</a>)`,
       `Paxton: "47 percent viewing him unfavorably and 34 percent viewing him favorably" (<a href="https://www.newsweek.com/poll-gives-ken-paxton-4-warning-signs-in-texas-race-against-james-talarico-12367049">Newsweek</a>)`,
       `Marshall "sued more than 700 patients over unpaid bills"; poll: "42 percent holding a favorable view and 44 percent an unfavorable one" (<a href="https://newsweek.com/roger-marshall-chances-kansas-senate-race-raucous-debate-12436148">Newsweek</a>)`,
+      `Marshall's approval "fell from 34% in 2024 to 26%" in the Docking Institute's Kansas Speaks survey (<a href="https://newsfromthestates.com/article/annual-kansas-speaks-survey-shows-distrust-politics-support-gov-laura-kelly">States Newsroom</a>)`,
       `Paxton's securities charges "were dismissed nine years later without any requirement to admit any wrongdoing" (<a href="https://en.wikipedia.org/wiki/Ken_Paxton">Wikipedia</a>)`,
     ],
     see: [{ label: 'Statewide results', anchor: 'statewide' }],
@@ -147,8 +148,8 @@ export const CLAIMS: Claim[] = [
     theme: 'race',
     quote: `Even in the blue tsunami of these midterms, Republicans won a clear majority of white men.`,
     claim: `Republicans won a clear majority of white men in the 2026 midterms.`,
-    verdict: 'Misleading',
-    summary: `The figure is right but the use is misleading. NBC's national exit poll, which his on-screen graphic shows, has white men voting 53% Republican. The same poll has white women voting Democratic by 8 points and white voters overall voting Democratic by 1. Picking out men makes white voters look more Republican than they were this year.`,
+    verdict: 'Mostly true',
+    summary: `The figure is right. NBC's national exit poll, which his on-screen graphic shows, has white men voting 53% Republican. The same poll has white women voting Democratic by 8 points and white voters overall voting Democratic by 1. So the point about white men holds, but white voters as a group split almost evenly this year.`,
     evidence: [
       `"White men (35%) 46% 53% White women (38%) 53% 45%… Race White voters (73%) 50% 49%" (Democrat first) (<a href="https://www.nbcnews.com/politics/2026-elections/exit-polls">NBC exit poll</a>)`,
     ],
@@ -162,13 +163,13 @@ export const CLAIMS: Claim[] = [
     quote: `Well, states like Michigan and Minnesota and Maine, where progressives won with narrower margins than so-called moderates, these states have white populations of 70% or above. In Maine, it's almost 90%. So comparing the results there to, say, Texas or Georgia, which have minority white populations, or even North Carolina, which has less than a 60% white population, and saying, how come El-Sayed and Flanagan and Jackson didn't do as well as Talarico in Texas or Jon Ossoff in Georgia or Roy Cooper in North Carolina, just isn't a fair comparison.`,
     claim: `The progressives ran in much whiter states, so comparing their margins with the Southern moderates' is unfair.`,
     verdict: 'Partly true',
-    summary: `The fair test is to compare each candidate with what a state's whiteness predicts. On this page's data, whiter states did swing less in 2026, so Hasan is right that raw margins mislead. But El-Sayed, Flanagan and Jackson still fall 6 to 11 points short of the swing their states' white share predicts, while moderates in equally white Iowa and Kansas beat it. So race explains part of the gap, not all of it. His population figures are right on the latest Census estimates.`,
+    summary: `His population figures are right. He is also right that raw margins mislead, which is why the critics' measures and the main article compare each race with its 2024 result. The main article's statewide regression controls for the white share of each state's electorate and still finds progressives a few points behind, and moderates in equally white Iowa and Kansas ran well ahead. So whiteness explains part of the gap, not all of it.`,
     evidence: [
-      `Census, July 2025, non-Hispanic white: ME 89.3%, MN 74.3%, MI 71.9%, NC 58.7%, GA 47.9%, TX 37.3% (<a href="https://www.census.gov/quickfacts/fact/table/GA,NC,MI,MN,ME,TX/PST045224">Census QuickFacts</a>)`,
+      `Census estimates, non-Hispanic white: ME 89.3%, MN 74.3%, MI 71.9%, NC 58.7%, GA 47.9%, TX 37.3% (<a href="https://www.census.gov/quickfacts/fact/table/GA,NC,MI,MN,ME,TX/PST045224">Census QuickFacts</a>)`,
     ],
     see: [
       { label: 'Statewide results', anchor: 'statewide' },
-      { label: 'Every estimate in one place', anchor: 'estimates' },
+      { label: 'All the estimates, side by side', anchor: 'estimates' },
     ],
   },
   {
@@ -196,9 +197,9 @@ export const CLAIMS: Claim[] = [
     quote: `El-Sayed got called a terrorist, a jihadist, a Muslim Brotherhood member, an anti-Semite by everyone from his Republican opponent to his former Democratic primary opponent to the President of the United States.`,
     claim: `Rogers, Haley Stevens and Trump called El-Sayed a terrorist, a jihadist, a Muslim Brotherhood member and an anti-Semite.`,
     verdict: 'True',
-    summary: `True, with the labels spread across the three people. Trump called El-Sayed a "violent terrorist," a "jihadist" and a "Muslim Brotherhood member," and wrote that he "hates Jews and Israel." Rogers said El-Sayed "pledged his support to the Muslim Brotherhood," a claim a fact-check found no evidence for, though Rogers denies calling him a terrorist. Stevens, in the primary, accused him of wanting to blame Jewish Americans for everyone's problems.`,
+    summary: `The labels are spread across the three people. Trump called El-Sayed a "jihadist" and a "Muslim Brotherhood member" (NBC) and a "Terrorist Sympathizer" (Newsweek), and wrote that he "hates Jews and Israel." Rogers said El-Sayed "pledged his support to the Muslim Brotherhood," a claim a fact-check found no evidence for, though Rogers denies calling him a terrorist. Stevens, in the primary, accused him of wanting to blame Jewish Americans for everyone's problems.`,
     evidence: [
-      `NBC reports Trump called El-Sayed a "violent terrorist," and at Port Huron "a 'jihadist,' calling him a 'Muslim Brotherhood member'" (<a href="https://www.nbcnews.com/politics/2026-election/trump-leans-islamophobic-rhetoric-michigan-rally-rcna605572">NBC</a>)`,
+      `NBC reports that at Port Huron Trump called El-Sayed "a 'jihadist,' calling him a 'Muslim Brotherhood member'" (<a href="https://www.nbcnews.com/politics/2026-election/trump-leans-islamophobic-rhetoric-michigan-rally-rcna605572">NBC</a>)`,
       `Trump on Truth Social: "He is a RADICAL Extremist, Terrorist Sympathizer" (<a href="https://www.newsweek.com/trump-calls-abdul-el-sayed-terrorist-sympathizer-renames-him-mohammed-12539234">Newsweek</a>); earlier: "a Communist loser who hates Jews and Israel" (<a href="https://www.washingtonexaminer.com/?p=4674386">Washington Examiner</a>)`,
       `Rogers said El-Sayed "pledged his support to the Muslim Brotherhood"; the fact-check found "no evidence" (<a href="https://www.bridgemi.com/michigan-government/fact-check-no-evidence-abdul-el-sayed-pledged-support-to-muslim-brotherhood/">Bridge Michigan</a>)`,
       `Rogers on Meet the Press: "I've never called him a terrorist." (<a href="https://thehill.com/homenews/state-watch/6171698-rogers-denies-calling-el-sayed-terrorist-michigan/">The Hill</a>)`,
@@ -252,8 +253,8 @@ export const CLAIMS: Claim[] = [
     theme: 'race',
     quote: `Roy Cooper, a white Christian man who faced zero discrimination, zero racism from cable news and from the President of the United States?`,
     claim: `Cooper faced no racism or discrimination from cable news or from Trump.`,
-    verdict: 'Partly true',
-    summary: `Cooper is white and a Presbyterian elder, and nothing found shows attacks on his race or religion. But Trump did not leave him alone. He revived the 1988 "Willie Horton" attack against Cooper, which critics called race-coded, and showed mugshots of people he said Cooper had released.`,
+    verdict: 'Mostly true',
+    summary: `Cooper is white and a Presbyterian elder, and nothing found shows attacks on his race or religion. Trump did go after him hard, reviving the 1988 "Willie Horton" attack, which critics called race-coded, and showing mugshots of people he said Cooper had released. That played on voters' fears, not on Cooper's identity.`,
     evidence: [
       `Cooper is "serving as a deacon and elder at White Memorial Presbyterian Church." (<a href="https://en.wikipedia.org/wiki/Roy_Cooper">Wikipedia</a>)`,
       `Trump "projected the mugshots of people he claimed former Governor Roy Cooper had released" (<a href="https://www.wunc.org/2026-09-17/trump-campaigns-for-whatley-in-gastonia-as-senate-race-enters-final-stretch">WUNC</a>)`,
@@ -269,7 +270,7 @@ export const CLAIMS: Claim[] = [
     quote: `Let's take Michigan and North Carolina once again. Moderate Roy Cooper wins by over 19 points. Progressive Abdul El-Sayed by seven. So Cooper outperformed El-Sayed by nearly three to one, right? But look at the outside money that was spent against each of these Democratic candidates. Over $130 million spent against El-Sayed. Around $40 million against Cooper. So more than three times as much outside money was spent opposing El-Sayed as opposing Cooper.`,
     claim: `Comparing Cooper's and El-Sayed's margins ignores that more than 3 times as much outside money was spent against El-Sayed.`,
     verdict: 'True',
-    summary: `His figures are right. Cooper won by 19.8 points and El-Sayed by 7.1. In the general election, outside ads opposing El-Sayed cost $134.3 million and ads opposing Cooper $41.9 million, a ratio of 3.2, and counting ads for the Republicans widens the gap. One caveat: money follows close races, and Michigan was expected to be closer than North Carolina, so the gap reflects the race as well as the candidate. The critics measured swing from 2024 rather than raw margins, but the money point applies to either.`,
+    summary: `His figures are right. Cooper won by 19.7 points and El-Sayed by 7.1. In the general election, outside ads opposing El-Sayed cost $134.3 million and ads opposing Cooper $41.9 million, a ratio of 3.2, by VoteLog's count. The main article's FEC figures put the opposition to El-Sayed at about $171 million and to Cooper at about $46 million, a ratio of 3.8. One caveat: money follows close races, and Michigan was expected to be closer than North Carolina, so the gap reflects the race as well as the candidate. The critics measured swing from 2024 rather than raw margins, but the money point applies to either.`,
     evidence: [
       `Michigan, general election: opposing El-Sayed "$134,253,880"; supporting Rogers "$36,864,698" (<a href="https://votelog.org/investigations/michigan-senate-general-money">Votelog</a>)`,
       `North Carolina, general election: opposing Cooper "$41,850,314"; supporting Whatley "$3,720,719" (<a href="https://votelog.org/investigations/north-carolina-senate-general-money">Votelog</a>)`,
@@ -322,7 +323,7 @@ export const CLAIMS: Claim[] = [
     quote: `Take Minnesota. Where progressive Peggy Flanagan, the Lieutenant Governor running for the Senate, supposedly underperformed in her victory compared to her moderate Democratic counterparts in, say, North Carolina or Georgia, who overperformed.`,
     claim: `Critics said Flanagan underperformed compared with moderates in places like North Carolina and Georgia.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. Flanagan was called an underperformer, with moderates as the contrast. Third Way set "Leftier Blue-State Democrats" against red-state moderates such as Cooper. The direct comparisons, though, were mostly with Iowa, Kansas and Klobuchar on her own ballot, not with North Carolina or Georgia.`,
+    summary: `Flanagan was called an underperformer, with moderates as the contrast. Third Way set "Leftier Blue-State Democrats" against red-state moderates such as Cooper. The direct comparisons, though, were mostly with Iowa, Kansas and Klobuchar on her own ballot, not with North Carolina or Georgia.`,
     evidence: [
       `"Flanagan 3 points behind" her party's House vote (<a href="https://www.thirdway.org/memo/moderates-made-democratic-majorities">Third Way</a>)`,
       `Yglesias: "if you look at how Peggy Flanagan performed in Minnesota, it's clear she would have lost in Iowa or Kansas." (<a href="https://www.slowboring.com/p/seventeen-thoughts-on-an-epic-repudiation">Slow Boring</a>)`,
@@ -338,8 +339,8 @@ export const CLAIMS: Claim[] = [
     theme: 'minnesota',
     quote: `But Minnesota is a state where Donald Trump and the Republican Party and Fox all successfully ginned up a fake national controversy over so-called Somali fraud…`,
     claim: `The national controversy over Somali fraud in Minnesota was fake.`,
-    verdict: 'Misleading',
-    summary: `The fraud was real. Feeding Our Future took more than $250 million in federal funds, its founder got a 500-month sentence, and 82 of the first 92 people charged were Somali American. What was inflated were claims around it. A viral video accused Somali-run daycares "without proof," and the state said its past checks of several of those centers found no fraud. Investigators found no evidence the money funded terrorism. Exaggerated and turned ethnic, yes; fake, no.`,
+    verdict: 'Partly true',
+    summary: `The fraud was real. Feeding Our Future took more than $250 million in federal funds, its founder got a 500-month sentence, and 82 of the first 92 people charged were Somali American. What was inflated were claims around it. A viral video accused Somali-run daycares "without proof," and the state said its past checks of several of those centers found no fraud. Investigators found no evidence the money funded terrorism. "Ginned up" fits the claims around the fraud; "fake" doesn't fit the fraud itself.`,
     evidence: [
       `"More than $250 million in federal funds was taken in the Feeding Our Future scheme overall"; Aimee Bock "received a 500-month sentence" (<a href="https://www.cnn.com/2026/05/21/us/minnesota-social-service-programs-fraud-charges">CNN</a>)`,
       `"Somali Americans make up 82 of the 92 defendants charged so far." (<a href="https://www.yahoo.com/news/articles/key-questions-minnesotas-fraud-schemes-223729572.html">AP via Yahoo</a>)`,
@@ -372,7 +373,7 @@ export const CLAIMS: Claim[] = [
     quote: `There's a reason why moderate Amy Klobuchar, who won the governor's race in Minnesota, only ran ahead of Flanagan by two points. That wasn't a moderate versus progressive thing. That was a local thing.`,
     claim: `Klobuchar ran only 2 points ahead of Flanagan, and the gap was caused by local factors, not ideology.`,
     verdict: 'Partly true',
-    summary: `The figure is about right: Klobuchar won by 12.8 points and Flanagan by 10.1, a gap of 2.7 on margin and 1.8 on vote share. But the conclusion doesn't follow. Both ran in the same state on the same day, so the fraud scandal and Walz's ratings hit both. Local factors can explain why both trailed Democrats elsewhere, not why Flanagan trailed Klobuchar. The gap is small, and ideology is one possible reason among several.`,
+    summary: `The figure is about right: Klobuchar won by 12.9 points and Flanagan by 10.1, a gap of 2.8 on margin and 1.8 on vote share. But the conclusion doesn't follow. Both ran in the same state on the same day, so the fraud scandal and Walz's ratings hit both. Local factors can explain why both trailed Democrats elsewhere, not why Flanagan trailed Klobuchar. The gap is small, and ideology is one possible reason among several.`,
     evidence: [
       `Governor: Klobuchar 55.46%, Demuth 42.63% (<a href="https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election">Wikipedia</a>)`,
       `Senate: Flanagan 53.70%, Tafoya 43.56% (<a href="https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota">Wikipedia</a>)`,
@@ -391,7 +392,7 @@ export const CLAIMS: Claim[] = [
     quote: `In California, for example, progressive Randy Villegas flipped a House Republican seat with an astonishing 36-point margin of victory. Progressive Victoria Broderick was the only Democrat to win a congressional race in Tennessee, knocking out a 16-year House Republican incumbent. Progressive LaKesha Womack beat a right-wing Republican in a Trump-plus-15 seat in North Carolina.`,
     claim: `Progressives Villegas, Broderick and Womack won big upsets in Republican-held seats.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. Villegas beat Republican David Valadao by about 36 points, with Bernie Sanders's backing. Womack beat former state House Speaker Tim Moore in a seat Trump carried by double digits (about 15 on this page's data). Broderick beat 16-year incumbent Scott DesJarlais by a few hundred votes; he conceded on November 16, before the AP had called it. So "the only Democrat" is right, since Justin Pearson lost the other competitive seat, TN-09, by about 1.1 points. The "progressive" label fits Villegas and Broderick, who uses it herself; Womack doesn't use it, and neither woman had a progressive group's endorsement. On "erasure": the centrist pieces checked here argue about Senate races, and where Yglesias cites a House race it is a progressive loss, Matt Dunlap in Maine's 2nd District.`,
+    summary: `Villegas beat Republican David Valadao by about 36 points, with Bernie Sanders's backing. Womack beat former state House Speaker Tim Moore in a seat Trump carried by double digits (about 15 by The Downballot's figures). Broderick beat 16-year incumbent Scott DesJarlais by a few hundred votes; he conceded on November 16, before the AP had called it. He is right that she was Tennessee's only Democratic winner: Justin Pearson lost TN-09 by about 1.1 points. The "progressive" label fits Villegas and Broderick, who uses it herself; Womack doesn't use it, and neither woman had a progressive group's endorsement. On "erasure": the centrist pieces checked here argue about Senate races, and where Yglesias cites a House race it is a progressive loss, Matt Dunlap in Maine's 2nd District.`,
     evidence: [
       `CA-22: "Randy Villegas … Percent 67.8"; "David G. Valadao … 32.2"; "100% (575 of 575) precincts reporting" (<a href="https://api.sos.ca.gov/returns/us-rep/district/22">California SoS</a>); "Bernie Sanders endorses Randy Villegas" (<a href="https://www.nbcnews.com/politics/2026-election/bernie-sanders-endorses-randy-villegas-wading-democratic-fight-key-hou-rcna244291">NBC</a>)`,
       `"DesJarlais conceded Monday afternoon after provisional ballots counted in Nashville showed Broderick expanding her narrow lead." (<a href="https://tennesseelookout.com/2026/11/16/desjarlais-concedes-tennessee-4th-congressional-district-to-democrat-victoria-broderick/">Tennessee Lookout</a>, Nov 16)`,
@@ -414,7 +415,7 @@ export const CLAIMS: Claim[] = [
     quote: `I've always thought of a moderate or a centrist in the Democratic Party as being a Bill Clinton, Rahm Emanuel, or even a Hillary Clinton type, a neoliberal, a supporter of free markets, a critic of big government, someone funded by corporate PACs, soft on billionaires, hawkish on immigration, pro-Israel. But the so-called moderates who flipped red seats in the Senate the other week don't sound like fans of billionaires or ICE or Israel. They sound like economic populists. They sound like Bernie Sanders.`,
     claim: `The moderates who flipped Senate seats ran against billionaires, ICE and Israel, like Bernie Sanders.`,
     verdict: 'Partly true',
-    summary: `Right on billionaires, not on the rest. All 8 Democrats who flipped Senate seats attacked billionaires. But the only one who backs abolishing ICE or opposes military aid to Israel is Troy Jackson, whom Hasan counts as a progressive. Talarico said he does not support abolishing ICE, Andrews, Turek, Hamilton and Colom ran on border security, and Cooper opposes withholding aid to Israel. Turek called himself "proudly a moderate."`,
+    summary: `Right on billionaires, not on the rest. All 8 Democrats who had flipped Senate seats when he spoke attacked billionaires (Peltola's Alaska win later made 9). But the only one who backs abolishing ICE or opposes military aid to Israel is Troy Jackson, whom Hasan counts as a progressive. Talarico said he does not support abolishing ICE, Andrews, Turek, Hamilton and Colom ran on border security, and Cooper opposes withholding aid to Israel. Turek called himself "proudly a moderate."`,
     evidence: [
       `Talarico on abolishing ICE: "No, and I never have." (<a href="https://www.tpr.org/government-politics/2026-10-15/talarico-says-he-doesnt-support-abolishing-ice-but-criticizes-their-work-under-trump-as-secret-police">TPR</a>)`,
       `Cooper "generally does not believe we should withhold aid from a critical ally like Israel" (<a href="https://jewishinsider.com/2025/08/democrats-top-senate-recruit-roy-cooper-rejects-effort-to-block-aid-to-israel/">Jewish Insider</a>)`,
@@ -432,7 +433,7 @@ export const CLAIMS: Claim[] = [
     quote: `Roy Cooper there, the new Democratic senator-elect from North Carolina, didn't really talk about billionaires when he ran for governor in 2016 and in 2020. I checked.`,
     claim: `Cooper didn't talk about billionaires in his 2016 and 2020 campaigns for governor.`,
     verdict: 'Mostly true',
-    summary: `Mostly true about the word. A scan of about 40 archived pages from Cooper's 2016 and 2020 campaign sites found no "billionaire," though some pages failed to load. But the populist pitch isn't new: in 2016 he attacked Governor McCrory's tax cuts for favoring "those at the top." The clips Hasan plays before this are genuine: Talarico at a February town hall, then Turek, Andrews and Cooper on election night.`,
+    summary: `True of the word, at least. A scan of about 40 archived pages from Cooper's 2016 and 2020 campaign sites found no "billionaire," though some pages failed to load. But the populist pitch isn't new: in 2016 he attacked Governor McCrory's tax cuts for favoring "those at the top." The clips Hasan plays before this are genuine: Talarico at a February town hall, then Turek, Andrews and Cooper on election night.`,
     evidence: [
       `Cooper, Oct 2016 debate: "He came through for the corporations and for those at the top, but everyday working people got tax increases." (<a href="https://www.politifact.com/factchecks/2016/oct/14/roy-cooper/roy-cooper-says-pat-mccrory-raised-taxes-middle-cl/">PolitiFact</a>)`,
       `Cooper, election night 2026: "North Carolinians will always matter more than the billionaires … and the insiders" (<a href="https://www.wfae.org/2026-11-03/democrat-roy-cooper-wins-u-s-senate-race">WFAE</a>)`,
@@ -476,7 +477,7 @@ export const CLAIMS: Claim[] = [
     theme: 'moderates',
     quote: `Well, my response is if normie Democrats, if moderate Democrats now want to bash billionaires and stop AI data centers and oppose aid to Israel, then sign me up too. We're all moderates now.`,
     claim: `Moderate Democrats now bash billionaires, want to stop AI data centers and oppose aid to Israel.`,
-    verdict: 'Misleading',
+    verdict: 'Partly true',
     summary: `Only the first part holds. The moderate winners did bash billionaires. On data centers they split: Andrews called for a 2-year moratorium and Colom for a pause, while Cooper, Turek, Brown and Hamilton did not, and Turek objected to his own party blocking a Republican data center bill. None of the moderate winners opposes aid to Israel. Cooper backs it, Talarico and Hamilton would cut offensive weapons, and the rest stated no position that could be found. The one Senate winner against military aid is Jackson, a progressive.`,
     evidence: [
       `Andrews called for a 2-year statewide moratorium on new data centers (<a href="https://www.live5news.com/2026/09/28/senate-candidate-dr-annie-andrews-calls-moratorium-data-centers/">Live 5</a>)`,
@@ -497,7 +498,7 @@ export const CLAIMS: Claim[] = [
     quote: `He was on my show two days after he won the election last week, and he looked straight down the camera and he said, Donald Trump, we'll call it Trumpcare. You can put your name on it. We'll just pass Medicare for all. You'll be super popular. History will remember you, and I'm happy to call it Trumpcare.`,
     claim: `On Hasan's show, El-Sayed offered to call Medicare for All "Trumpcare" if Trump would pass it.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. El-Sayed made the offer in a Zeteo interview that ran on November 6, three days after the election rather than two. The lines "You'll be super popular. History will remember you" don't appear in the coverage and may be Hasan's paraphrase.`,
+    summary: `El-Sayed made the offer in a Zeteo interview that ran on November 6, three days after the election rather than two. The lines "You'll be super popular. History will remember you" don't appear in the coverage and may be Hasan's paraphrase.`,
     evidence: [
       `El-Sayed: "If he wants to pass Trumpcare-for-All, I'm ok with it. He seems to like to put his name on things." and "Donald, if you're watching, we'll put your name on it." (<a href="https://www.commondreams.org/news/trumpcare-for-all-vs-medicare-for-all">Common Dreams</a>)`,
       `Zeteo, Nov 6: "his plan to persuade Donald Trump to sign off on a Medicare-for-All bill" (<a href="https://zeteo.com/p/abdul-el-sayed-talks-to-zeteo-about">Zeteo</a>)`,
@@ -528,7 +529,7 @@ export const CLAIMS: Claim[] = [
     quote: `Chris Van Hollen was supposed to be running for president. He was getting a lot of encouragement from progressives to run. He came on my show a few weeks ago and I said to him, do you want to be Senate Majority Leader? Abdul El-Sayed had been on my show a few weeks before that and endorsed Chris Van Hollen as Senate Majority Leader candidate. And Chris Van Hollen said, no, I'm kicking the tires on a presidential bid and I'll decide in the new year.`,
     claim: `Van Hollen told Hasan he was weighing a presidential run, after El-Sayed had backed Van Hollen for leader on Hasan's show.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. On October 2 Van Hollen told Hasan he was "kicking the tires on a 2028 national campaign." The "new year" line isn't in the free part of the interview, so it is unverified. El-Sayed did back Van Hollen for leader well before October, publicly at a July rally. Whether he first said it on Hasan's show can't be checked, because that interview is paywalled.`,
+    summary: `On October 2 Van Hollen told Hasan he was "kicking the tires on a 2028 national campaign." The "new year" line isn't in the free part of the interview, so it is unverified. El-Sayed did back Van Hollen for leader well before October, publicly at a July rally. Whether he first said it on Hasan's show can't be checked, because that interview is paywalled.`,
     evidence: [
       `Van Hollen, Oct 2: "Well, no. I'm very focused on kicking the tires on a 2028 national campaign. Presidential campaign." (<a href="https://x.com/DropSiteNews/status/2106118381300596904">Drop Site clip</a>; <a href="https://zeteo.com/p/is-chris-van-hollen-running-for-president">Zeteo</a>)`,
       `El-Sayed at a rally with Van Hollen, July 25: "I was the first to be calling on him as the next leader, so I would love to see him run" (<a href="https://www.yahoo.com/news/politics/articles/el-sayed-backs-maryland-chris-103212363.html">Michigan Advance via Yahoo</a>)`,
@@ -545,7 +546,7 @@ export const CLAIMS: Claim[] = [
     quote: `I would point out that the momentum is certainly with Chris Van Hollen in the sense that people have been frustrated with Chuck Schumer for a long time. All of the polls show that the majority of grassroots normie Democrats are anti-Schumer and anti-Jeffries.`,
     claim: `All the polls show most ordinary Democrats are against Schumer and Jeffries.`,
     verdict: 'Partly true',
-    summary: `Partly true for Schumer and wrong for Jeffries. Schumer is unpopular with his own voters, but the general polls show a plurality against him, not a majority: Democrats split 38% approve, 42% disapprove in one, and in Politico's poll 47% wanted someone else to lead. Democrats approved of Jeffries, 46% to 33%. Majorities against both leaders show up mainly in surveys of activist groups.`,
+    summary: `Partly true for Schumer and wrong for Jeffries. Schumer is unpopular with his own voters, but the general polls show a plurality against him, not a majority: Democrats split 38% approve, 42% disapprove in one, and in Politico's poll 47% wanted someone else to lead. Democrats approved of Jeffries, 46% to 33%. Majorities against both leaders show up mainly in surveys of activist groups. Both kept their posts: Jeffries was nominated 251 to 11 on November 18, and Schumer won 38 to 12 on December 1.`,
     evidence: [
       `Economist/YouGov, Oct 23 to 26, Democrats: Schumer "Total Approve 38%… Total Disapprove 42%"; Jeffries "Total Approve 46%… Total Disapprove 33%" (<a href="https://d3nkl3psvxxpe9.cloudfront.net/documents/econTabReport_AdxdJpN.pdf">YouGov crosstabs</a>)`,
       `"a new POLITICO poll found 47 percent of likely Democratic midterms voters want someone else to lead the party in the upper chamber" (<a href="https://www.politico.com/news/2026/06/02/things-to-watch-tuesday-primaries-00945899">Politico</a>)`,
@@ -562,7 +563,7 @@ export const CLAIMS: Claim[] = [
     quote: `But I would note that just an hour or two before we tape this, Chris Van Hollen was in Denver, Colorado, at the Majority Democrats meeting of where next for the Dems. For those of you who don't know, the Majority Dems is a moderate group, is a centrist group. This is not some lefty group of activists. And yet when he announced from the stage that he's running to be Senate majority leader, the crowd went insane, cheering. The whole room was cheering for him. So if I was Chuck Schumer, I'd be worried about that reaction in Denver.`,
     claim: `When Van Hollen announced his run at a centrist group's meeting in Denver, the whole room cheered wildly.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. Reuters reported a standing ovation. Dave Weigel, who was in the room, said later in the same episode that about half the room stood and the rest applauded more lightly, so "the whole room" overstates it. On the group, Weigel described it as a home for "non-left-wing Democrats" but called the conference itself "not ideological." So "not some lefty group" is fair, and "centrist" is a stretch.`,
+    summary: `Reuters reported a standing ovation. Dave Weigel, who was in the room, said later in the same episode that about half the room stood and the rest applauded more lightly, so "the whole room" overstates it. On the group, Weigel described it as a home for "non-left-wing Democrats" but called the conference itself "not ideological." So "not some lefty group" is fair, and "centrist" is a stretch.`,
     evidence: [
       `"when he told the crowd in Denver he was challenging Schumer, he received a standing ovation" (<a href="https://www.yahoo.com/news/politics/articles/incoming-house-speaker-jeffries-heckled-194959856.html">Reuters via Yahoo</a>)`,
       `"loud applause… some shouted 'Leader!'" (<a href="https://www.commondreams.org/news/van-hollen-whats-next">Common Dreams</a>)`,
@@ -596,7 +597,7 @@ export const CLAIMS: Claim[] = [
     quote: `And the most important point is he wasn't the architect of this victory. This idea that they won 56 seats because of Chuck Schumer is absurd. As you mentioned, in a couple of cases, as Chris Van Hollen's pointed out, you have senators who wouldn't be there if Chuck Schumer had his way. Troy Jackson from Maine, he backed Janet Mills, useless. Abdul El-Sayed from Michigan, he backed Haley Stevens, a traitor to the [inaudible]. Great choice there.`,
     claim: `Schumer wasn't the architect of the 56-seat win; he backed Mills and Stevens against two of the winners.`,
     verdict: 'Mostly true',
-    summary: `The seat count ran a few days ahead of the results: Democrats had 55 when he spoke, and Alaska made it 56 when it was called for Mary Peltola on November 17. His examples are right. Schumer recruited and endorsed Janet Mills in Maine before she quit the race, and backed Stevens in Michigan, as the <a href="#schumer">main article</a> details. Stevens later endorsed Rogers against El-Sayed. Whether Schumer was the "architect" is a judgement.`,
+    summary: `The seat count ran a few days ahead of the results: Democrats had 55 when he spoke, and Alaska made it 56 when it was called for Mary Peltola on November 17. His examples are right. Schumer recruited and endorsed Janet Mills in Maine before she quit the race, and backed Stevens in Michigan, as the <a href="/midterms-2026-factions/#schumer">main article</a> details. Stevens later endorsed Rogers against El-Sayed. Whether Schumer was the "architect" is a judgement.`,
     evidence: [
       `Reuters put the Senate "at least 55-44" (<a href="https://www.yahoo.com/news/politics/articles/incoming-house-speaker-jeffries-heckled-194959856.html">Reuters via Yahoo</a>); Alaska's "last ballots are scheduled to be counted Nov. 18" (<a href="https://www.adn.com/politics/2026/11/10/peltola-adds-to-lead-over-sullivan-after-large-batch-of-ballots-drop-but-alaskas-senate-race-is-still-tight/">ADN</a>); on Nov 17 "The Associated Press has called the race for the Democrat" (<a href="https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska">Alaska Public Media</a>), putting "the Senate balance of power at 56-44" (<a href="https://time.com/article/2026/11/18/democrat-mary-peltola-wins-alaska-senate-race/">TIME</a>). Certified Nov 23: "Peltola earned 50.1% of the vote, or 144,583" and Sullivan "45.8%, or 132,022"; Sullivan conceded on Nov 24 (<a href="https://www.adn.com/politics/2026/11/23/division-of-elections-certifies-alaska-election-results/">ADN</a>)`,
       `Stevens endorsed Rogers on November 1 (<a href="https://www.axios.com/2026/11/01/haley-stevens-mike-rogers-church-michigan-senate">Axios</a>)`,
@@ -615,13 +616,16 @@ export const CLAIMS: Claim[] = [
     quote: `In Florida, Angie Nixon might have made it to the Senate had Chuck Schumer got involved earlier. She blames him.`,
     claim: `Nixon might have won Florida with earlier help from Schumer, and she blames him.`,
     verdict: 'Partly true',
-    summary: `Half right. Nixon, who came within 3 points, says earlier money would have won it, and that the big money came a day or two before the election when she needed it in September. When she asked Schumer for help, his answer was "basically a 'we will see.'" But "she blames him" is wrong. Asked how much responsibility she puts on Schumer personally, she said "it's not about placing blame on people" and blamed herself.`,
+    summary: `Nixon, who came within 3 points, says earlier money would have won it, and that the big money came a day or two before the election when she needed it in September. When she asked Schumer for help, his answer was "basically a 'we will see.'" But "she blames him" is wrong. Asked how much responsibility she puts on Schumer personally, she said "it's not about placing blame on people" and blamed herself. The record backs her complaint about the money: the party network and the DSCC spent nothing for her independently, and Schumer's PAC gave $5,000 on September 17. She told Salon national Democrats had written Florida off.`,
     evidence: [
       `Nixon: "if I would have had five more million, I'm sure we would have won"; "we got a nice chunk like a day before or a two days before the election" (<a href="https://www.youtube.com/watch?v=MjpgN9cg7_0">The Don Lemon Show</a>)`,
       `Nixon, asked about Schumer personally: "it's not about placing blame on people"; later: "at the end of the day, we I put the blame on my my myself" (<a href="https://www.youtube.com/watch?v=MjpgN9cg7_0">The Don Lemon Show</a>)`,
       `"When I did speak with Sen. Schumer on the phone, it was basically a 'we will see'" (<a href="https://www.salon.com/2026/11/05/angie-nixon-could-have-won-florida-national-democrats-failed-her/">Salon</a>)`,
     ],
-    see: [{ label: 'Accusations against the leaders', anchor: 'leader-claims' }],
+    see: [
+      { label: 'Accusations against the leaders', anchor: 'leader-claims' },
+      { label: 'Senate money', anchor: 'senate-money' },
+    ],
   },
   {
     slug: 'colom-credit',
@@ -631,12 +635,13 @@ export const CLAIMS: Claim[] = [
     theme: 'schumer',
     quote: `And of course, Mississippi, he's trying to take credit for Mississippi. Kirsten Gillibrand gave him credit for Mississippi. I just saw Symone Sanders interview Scott Colom in Mississippi, and he said, no, I'm not giving credit to Chuck Schumer. He did not recruit me. The people in Mississippi recruited me. And I consulted with people like Raphael Warnock. So he's going out of his way not to give credit to Chuck Schumer, which is kind of embarrassing.`,
     claim: `Colom refused to give Schumer credit for his Mississippi win, saying Schumer didn't recruit him.`,
-    verdict: 'Partly true',
-    summary: `Right that Colom rejects the recruiting credit, but the quote is Hasan's paraphrase. Colom said the people of Mississippi recruited him and that he talked to Warnock. He did not refuse Schumer all credit: he said he "thanked him for his part in making this happen." Schumer had claimed the recruitment himself. Gillibrand's defense of the party's role appears only in a search summary, so it is unverified here.`,
+    verdict: 'Mostly true',
+    summary: `Right that Colom rejects the recruiting credit, though the quote is Hasan's paraphrase of an MS NOW interview with Symone Sanders Townsend. Colom said the people of Mississippi recruited him and that he talked to Warnock. He did not refuse Schumer all credit: he said he "thanked him for his part in making this happen." Schumer had claimed the recruitment himself. Gillibrand did credit the party in Mississippi on November 10, citing resources to register 100,000 voters, a claim the main article rates unsupported. Colom later voted for Schumer as leader.`,
     evidence: [
       `Colom: "It's not accurate to say he recruited me, though, because the people of Mississippi recruited me." He "thanked him for his part in making this happen." (<a href="https://www.ms.now/news/scott-colom-interview-mississippi-schumer-senate-leader">MS NOW</a>)`,
       `Colom: "I talked to several national leaders like Reverend Warnock about the potential of winning this race" (<a href="https://www.yahoo.com/news/politics/articles/scott-colom-chuck-schumer-didnt-140000347.html">Yahoo</a>)`,
       `Colom pushed back after Schumer claimed to have recruited him (<a href="https://newrepublic.com/post/217987/scott-colom-pushes-back-schumer-recruit-mississippi-senate-win">The New Republic</a>)`,
+      `Colom, Dec 1: "Senator Schumer is best positioned to help me get results for Mississippi" (<a href="https://www.wlox.com/2026/12/01/sen-elect-scott-colom-explains-vote-schumer-majority-leader/">WLOX</a>)`,
     ],
     see: [{ label: 'Accusations against the leaders', anchor: 'leader-claims' }],
   },
@@ -649,9 +654,11 @@ export const CLAIMS: Claim[] = [
     quote: `But the next two years, Donald Trump's lame duck when he's going to be as dangerous as you can imagine with nothing to lose. We need someone who can stand up to Donald Trump, not someone who Donald Trump praises as an old friend of his.`,
     claim: `Trump praises Schumer as an old friend.`,
     verdict: 'Unsupported',
-    summary: `No case turned up of Trump calling Schumer an old friend. A Trump adviser told Axios the two New Yorkers are "longtime acquaintances" with "camaraderie behind the scenes," and the same piece quotes a Trump adviser saying Schumer has "become a radical leftist."`,
+    summary: `No case turned up of Trump calling Schumer an old friend. A Trump adviser told Axios the two New Yorkers are "longtime acquaintances" with "camaraderie behind the scenes," and the same piece quotes a Trump adviser saying Schumer has "become a radical leftist." In late November Trump said it would be hard to work with Schumer, but after the December 1 vote he praised his re-election as leader: "He did a good job and I think he deserves it."`,
     evidence: [
       `The two are "longtime acquaintances" with "camaraderie behind the scenes"; a Trump adviser says Schumer has "become a radical leftist" (<a href="https://www.axios.com/2026/02/13/trump-schumer-new-york-witkoff-lutnick">Axios</a>)`,
+      `Trump criticised Schumer as Democrats debated their leadership (<a href="https://aljazeera.com/news/2026/11/22/trump-criticises-schumer-amid-push-for-new-democrat-leadership-in-us-senate">Al Jazeera, Nov 22</a>)`,
+      `Trump after the vote: "He did a good job and I think he deserves it." (<a href="https://www.commondreams.org/news/trump-schumer-senate-leader">Common Dreams</a>)`,
     ],
   },
   {
@@ -663,13 +670,13 @@ export const CLAIMS: Claim[] = [
     quote: `And his replacement, by the way, Senator-elect Stratton is against Chuck Schumer. And by the way, again, if he's the guy who was the architect of this victory of these seven flips of new senators coming in, then why don't we just let them vote? Let the newbies vote. Just give them the vote and see what they think. Cause most of them run against Schumer.`,
     claim: `Stratton opposes Schumer, and most of the 7 new senators who flipped seats ran against him.`,
     verdict: 'Partly true',
-    summary: `Right on Stratton, wrong on the counts. Stratton pledged in her primary not to back Schumer and repeated it after the election; after the December 1 vote, which Schumer won, she said she "did not support Senator Schumer." Democrats flipped 8 seats when he spoke, and 9 once Alaska was called, not 7. Of the 9 flip winners, only 3 pledged against Schumer during the campaign: Jackson, Hamilton and Andrews (Andrews still wanted "generational change" but named no choice before the secret-ballot vote). Across all 13 incoming Democratic senators it is 6, adding El-Sayed, Flanagan and Stratton. Either way, not "most."`,
+    summary: `Right on Stratton, wrong on the counts. Stratton pledged in her primary not to back Schumer and reaffirmed it right after the election, though by November 17 she told NBC she was "hearing everybody out"; after the December 1 vote she said she "did not support Senator Schumer." Democrats had flipped 8 seats when he spoke, and 9 once Alaska was called, not 7. Of the 9 flip winners, only 3 pledged against Schumer during the campaign: Jackson, Hamilton and Andrews. Andrews kept calling for "generational change" but never named a choice in public. Across all 13 incoming Democratic senators it is 6, adding El-Sayed, Flanagan and Stratton. Either way, not "most." The newcomers did get to vote, on December 1, and Schumer won 38 to 12 by an anonymous-source count. Hamilton said he voted for Van Hollen, Turek wrote in Tammy Duckworth, and Colom voted for Schumer.`,
     evidence: [
       `Stratton, March: "I've made it clear that I would not support Chuck Schumer as leader of the Democratic caucus" (<a href="https://thehill.com/homenews/senate/5791576-illinois-democrat-stratton-chuck-schumer-leader/">The Hill</a>)`,
       `After the election: "She was a no vote for U.S. Sen. Chuck Schumer's bid for majority leader" and "reaffirmed that promise Tuesday" (<a href="https://www.centralillinoisproud.com/news/local-news/senator-stratton-vows-no-schumer/">CIProud/WMBD</a>)`,
       `Democrats "flipped at least eight Senate seats" (<a href="https://www.cbsnews.com/news/chris-van-hollen-challenge-chuck-schumer-senate-majority-leader-democrat/">CBS News</a>); Peltola's Alaska win, called Nov 17, made it nine (<a href="https://alaskapublic.org/news/politics/elections/2026-11-17/mary-peltola-wins-u-s-senate-seat-in-alaska">Alaska Public Media</a>)`,
       `Andrews "has pledged not to support Schumer... But she has yet to give her support to Van Hollen or anyone else" (<a href="https://thehill.com/homenews/senate/6223162-whip-schumer-van-hollen-leadership-race/">The Hill whip list, Nov 18</a>); she "has yet to decide who she will support" (<a href="https://www.postandcourier.com/politics/andrews-undecided-in-senate-leadership-vote/article_55b77f6d-b54b-412f-ae65-fead6a90feb3.html">Post and Courier, Nov 17</a>)`,
-      `Stratton after the vote: she "did not support Senator Schumer" (<a href="https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/">TIME, Dec 1</a>)`,
+      `Stratton after the vote: she "did not support Senator Schumer"; Hamilton: "Today, I voted to support new leadership" (<a href="https://time.com/article/2026/12/01/senate-majority-leader-schumer-van-hollen-vote-democrats/">TIME, Dec 1</a>)`,
       `NBC headline: "Stratton undecided on Senate leadership battle: 'I'm hearing everybody out'" (<a href="https://www.nbcnews.com/meet-the-press/video/stratton-undecided-on-senate-leadership-battle-i-m-hearing-everybody-out-273674821720">NBC, Nov 17</a>)`,
       `Who pledged against Schumer during the campaign (<a href="https://thehill.com/homenews/senate/6030959-schumer-senate-leader-future/">The Hill</a>); where the newcomers stand now (<a href="https://whipcount.dropsitenews.com/">Drop Site whip count</a>)`,
     ],
@@ -687,7 +694,7 @@ export const CLAIMS: Claim[] = [
     quote: `Send single bills, do a federal minimum wage of 20 bucks or whatever it is and send it and let Donald Trump veto a higher minimum wage. Let the world see the Republicans did that. Same with corporate PAC money. Same with surveillance pricing. Same with all these issues [that] have huge popular support across the American public getting rid of them. Do it. Let Trump be the veto guy.`,
     claim: `A $20 minimum wage, a ban on corporate PAC money and an end to surveillance pricing all have huge public support.`,
     verdict: 'Partly true',
-    summary: `Partly supported. A $20 federal minimum wage had 74% support in a 2023 poll, and 76% backed banning surveillance pricing in a 2026 poll; both were done for advocacy groups. No national poll on banning corporate PAC money turned up. Medicare for All, which Molly Jong-Fast raises just before, polled at 66%, but opposition rose to 64% when people were told it could mean higher taxes.`,
+    summary: `A $20 federal minimum wage had 74% support in a 2023 poll, and 76% backed banning surveillance pricing in a 2026 poll; both were done for advocacy groups. No national poll on banning corporate PAC money turned up. Medicare for All, which Molly Jong-Fast raises just before, polled at 66%, but opposition rose to 64% when people were told it could mean higher taxes.`,
     evidence: [
       `$20 minimum wage: 74% support, Data for Progress, May 2023 (<a href="https://truthout.org/articles/74-percent-of-voters-support-raising-federal-minimum-wage-to-20-an-hour/">Truthout</a>)`,
       `"76% of voters support banning companies from using customers' personal data…" (<a href="https://groundworkcollaborative.org/news/strong-majority-of-americans-want-corporations-to-end-deceptive-surveillance-pricing-schemes/">Groundwork Collaborative</a>)`,
@@ -717,7 +724,7 @@ export const CLAIMS: Claim[] = [
     quote: `It absolutely kills me that people don't actually look at what happened in Maine and just are now hiding behind these fancy charts and graphs online of progressive underperformance. Moderate overperformance. The Matt Yglesias of this world who say, oh, Troy Jackson underperformed. Are you fucking kidding me? Troy Jackson beat a woman who was senator there for 30 years. Who was head of appropriations. Defeated five Democrats in a row, Molly.`,
     claim: `Yglesias said Jackson underperformed, though Jackson beat a 30-year senator and Appropriations chair who had beaten 5 Democrats in a row.`,
     verdict: 'Mostly true',
-    summary: `Yglesias never wrote "Troy Jackson underperformed," but on election night he posted a chart that put Maine last at −17.8 points under the legend "negative = Democratic underperformance." So Hasan has the substance right. His Collins facts are right too: she took office in 1997, chaired Appropriations from 2025, and beat 5 Democrats in a row. Both things are true: Jackson beat a strong incumbent, and he ran well behind the national swing. Yglesias himself listed Collins among the few Republicans with "impressive electoral performances."`,
+    summary: `Yglesias never wrote "Troy Jackson underperformed," but on election night he posted a chart that put Maine last at −17.8 points under the legend "negative = Democratic underperformance." So Hasan has the substance right. His Collins facts are right too: she took office in 1997, chaired Appropriations from 2025, and beat 5 Democrats in a row. Jackson beat a strong incumbent and still ran well behind the national swing. Yglesias himself listed Collins among the few Republicans with "impressive electoral performances."`,
     evidence: [
       `Yglesias's chart: "Ranked by performance above or below a 14.5-point Democratic swing"; Maine −17.8; "negative = Democratic underperformance" (<a href="https://x.com/mattyglesias/status/2117852730429677834">Yglesias on X</a>)`,
       `Collins was one of "the only three Republicans I'm aware of who put up impressive electoral performances" (<a href="https://www.slowboring.com/p/seventeen-thoughts-on-an-epic-repudiation">Slow Boring</a>)`,
@@ -737,7 +744,7 @@ export const CLAIMS: Claim[] = [
     quote: `Forget Janet Mills, who, by the way, didn't endorse Troy Jackson until the very end. Another bad loser. Why are there such bad losers, these centrist candidates? Left is accused of not being loyal. The left all got behind. Francesca Hong went and campaigned in Wisconsin for David Crowley.`,
     claim: `Mills didn't back Jackson until the very end, while progressive Francesca Hong campaigned for the moderate who beat her.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. Mills declined to endorse Jackson in July, while saying Collins "should be defeated," and never formally endorsed him. On October 29, 5 days before the election, she said she had voted for him. Jackson's campaign only asked for her backing in mid-October. Hong did campaign for Crowley after he beat her in Wisconsin's governor primary.`,
+    summary: `Mills declined to endorse Jackson in July, while saying Collins "should be defeated," and never formally endorsed him. On October 29, 5 days before the election, she said she had voted for him. Jackson's campaign only asked for her backing in mid-October. Hong did campaign for Crowley after he beat her in Wisconsin's governor primary.`,
     evidence: [
       `July: Mills "doesn't endorse Troy Jackson, says Collins should be defeated" (<a href="https://justthenews.com/politics-policy/mills-doesnt-endorse-troy-jackson-says-collins-should-be-defeated">Just the News</a>)`,
       `Oct 29: no formal endorsement; Mills said she voted for Jackson; Jackson left her a voicemail about an endorsement on Oct 16 (<a href="https://www.bangordailynews.com/2026/10/29/politics/troy-jackson-sought-janet-mills-backing-after-telling-susan-collins-shut-up/">Bangor Daily News</a>)`,
@@ -753,7 +760,7 @@ export const CLAIMS: Claim[] = [
     quote: `But go back to 2020, Molly. Sara Gideon was the moderate Democratic candidate. I think she was the Speaker of the House in Maine. Handpicked by Chuck Schumer. They spent tens of millions of dollars. Tens of millions. And Susan Collins wiped her out in a year when Joe Biden won the presidential. She should have been on coattails. She lost. Troy Jackson comes along. 30 years of Susan Collins ends. This guy should be a hero in the Democratic Party. Not facing snark from centrist pundits. Oh, well, progressive underperformance. What the hell are you talking about? He did what none of Chuck Schumer's people could do over the last 30 years. What none of the centrist candidates could do over the last 30 years.`,
     claim: `Schumer's handpicked 2020 candidate spent tens of millions and lost to Collins as Biden won Maine; Jackson did what none of Schumer's people could.`,
     verdict: 'Mostly true',
-    summary: `Mostly right. Gideon was Speaker of the Maine House, and the DSCC endorsed her within a day of her launch. She spent $48 million to Collins's $23 million and lost by 8.6 points while Biden carried Maine by more than 9. "Handpicked by Schumer" stretches a quick party endorsement; no source shows Schumer recruited her personally. Jackson is the first Democrat to beat Collins in 6 tries, though "Schumer's people" fits only the races since Schumer took over the DSCC in 2005.`,
+    summary: `Gideon was Speaker of the Maine House, and the DSCC endorsed her within a day of her launch. She spent $48 million to Collins's $23 million and lost by 8.6 points while Biden carried Maine by more than 9. "Handpicked by Schumer" stretches a quick party endorsement; no source shows Schumer recruited her personally. Jackson is the first Democrat to beat Collins in 6 tries, though "Schumer's people" fits only the races since Schumer took over the DSCC in 2005.`,
     evidence: [
       `The DSCC said it was "proud to fight alongside" Gideon within 24 hours of her launch; a rival blamed "Chuck Schumer and D.C. lobbyists" (<a href="https://freebeacon.com/politics/maine-dems-blast-national-party-for-quick-endorsement-in-primary/">Free Beacon</a>)`,
       `Gideon spent $48 million and Collins $23 million; "Collins unexpectedly defeated Gideon by 8.6 points" (<a href="https://en.wikipedia.org/wiki/2020_United_States_Senate_election_in_Maine">Wikipedia</a>)`,
@@ -769,7 +776,7 @@ export const CLAIMS: Claim[] = [
     quote: `He was about two, three points behind Jocelyn Benson, which is not huge.`,
     claim: `El-Sayed ran about 2 to 3 points behind Governor Jocelyn Benson on the same ballot.`,
     verdict: 'Mostly true',
-    summary: `About right. El-Sayed took 52.5% to Benson's 54.6%, about 2 points behind her in vote share. On margin he trailed by about 3.8 points, 7.1 against 10.9, a little more than Hasan says. Because both ran on the same ballot, this is one of the cleaner comparisons available.`,
+    summary: `El-Sayed took 52.5% to Benson's 54.6%, about 2 points behind her in vote share. On margin he trailed by about 3.7 points, a little more than Hasan says. Because both ran on the same ballot, this is one of the cleaner comparisons available.`,
     evidence: [
       `Senate: El-Sayed 52.54%, Rogers 45.46% (<a href="https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Michigan">Wikipedia</a>)`,
       `Governor: Benson 54.57%, James 43.72% (<a href="https://en.wikipedia.org/wiki/2026_Michigan_gubernatorial_election">Wikipedia</a>)`,
@@ -789,7 +796,7 @@ export const CLAIMS: Claim[] = [
     quote: `You have the media attacks. Somebody made a good point, right? You've seen the meme of like the protective soldier, like Abdul El-Sayed and James Talarico together basically protected all the other Democratic candidates from being attacked by the media. They absorbed all the Fox attacks, all the Trump attacks, which allowed Annie Andrews to creep along, creep past the finish line when no one was paying attention to South Carolina or Scott Colom in Mississippi.`,
     claim: `El-Sayed and Talarico absorbed the attacks, which let Andrews and Colom win unnoticed.`,
     verdict: 'Unsupported',
-    summary: `The pieces are real but the link is not shown. About $46 million in Republican ads tied El-Sayed to terrorism, 9/11 or Islam, and Fox mentioned him 4,047 times against 84 for Andrews. Colom won Mississippi by about 4,669 votes after a week-long count. But no study shows that the attacks on El-Sayed and Talarico are why Andrews and Colom won, and the meme he cites could not be found.`,
+    summary: `About $46 million in Republican ads tied El-Sayed to terrorism, 9/11 or Islam, and Fox mentioned him 4,047 times against 84 for Andrews. Colom won Mississippi by about 4,669 votes after a week-long count. But nothing shows that the attacks on El-Sayed and Talarico are why Andrews and Colom won, and the meme he cites could not be found.`,
     evidence: [
       `About $46 million in GOP ads tied El-Sayed to terrorism, 9/11 or Islam (<a href="https://www.ibtimes.co.uk/republican-ads-abdul-el-sayed-michigan-senate-1830124">IBTimes, citing WaPo/AdImpact</a>)`,
       `Andrews "got 84 mentions and 1.2 hours of coverage" on Fox (<a href="https://www.dailykos.com/stories/2026/11/8/800125121/news/fox-and-the-gop-were-so-focused-on-the-wrong-thing-they-let-annie-andrews-win-sc/">Daily Kos</a>)`,
@@ -805,7 +812,7 @@ export const CLAIMS: Claim[] = [
     quote: `The whole thing is absurd to do these stupid graphs, say progressives underperformed. Progressives saved the day. And they all ran, by the way, on progressive platforms. I went back and checked. Go watch Roy Cooper. Go watch Roy Cooper's speeches in 2020 when he ran for governor and watch his speeches this time. He didn't mention attacking billionaires back then. Now he's all populist attacking billionaires. Well, good. I'm glad he sounds like Bernie.`,
     claim: `The winning Democrats all ran on progressive platforms, and Cooper went from ignoring billionaires to attacking them.`,
     verdict: 'Partly true',
-    summary: `Partly true. Anti-billionaire language was nearly universal; progressive platforms were not, and Turek and Talarico contradict "all." Cooper did shift his language, as the earlier Cooper card shows. But Turek ran an ad against transgender athletes in women's sports and backed the Laken Riley Act, and Talarico praised Trump's border record and backed oil and gas. Only Jackson ran on the full left platform of abolishing ICE and ending military aid to Israel.`,
+    summary: `Anti-billionaire language was nearly universal; progressive platforms were not, and Turek and Talarico contradict "all." Cooper did shift his language, as the earlier Cooper card shows. But Turek ran an ad against transgender athletes in women's sports and backed the Laken Riley Act, and Talarico praised Trump's border record and backed oil and gas. Only Jackson ran on the full left platform of abolishing ICE and ending military aid to Israel.`,
     evidence: [
       `Turek ran an ad opposing transgender athletes in women's sports; Talarico "credited President Donald Trump's success on the border" and backed an "all-of-the-above" energy policy (<a href="https://www.csmonitor.com/USA/Politics/2026/1111/senators-blue-dog-turek-talarico-hamilton">CS Monitor</a>)`,
       `Turek: "He said he would have supported the Laken Riley Act" (<a href="https://www.semafor.com/article/10/25/2026/josh-turek-is-running-a-radically-centrist-campaign">Semafor</a>)`,

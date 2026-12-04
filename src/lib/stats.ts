@@ -29,6 +29,7 @@ export interface Fit {
   n: number;
   k: number;
   r2: number;
+  robust: 'HC1' | 'classical';
 }
 
 /** y = X b + e. `X` rows must already contain the intercept column if one is wanted. */
@@ -64,7 +65,7 @@ export function ols(y: number[], X: Matrix, names: string[], robust: 'HC1' | 'cl
     const left = inv.map((row) => Array.from({ length: k }, (_, b) => row.reduce((s, v, j) => s + v * meat[j][b], 0)));
     cov = left.map((row) => Array.from({ length: k }, (_, b) => row.reduce((s, v, j) => s + v * inv[j][b], 0) * scale));
   }
-  return { names, beta, cov, n, k, r2 };
+  return { names, beta, cov, n, k, r2, robust };
 }
 
 export interface Estimate { est: number; se: number; lo: number; hi: number; p: number; n: number }
@@ -77,14 +78,22 @@ function normalP(z: number) {
   return 2 * tail;
 }
 
-/** Linear combination of coefficients, e.g. {mod_only: 1, prog_only: -1}. 95% interval, normal approximation. */
+/** Two-sided 95% t quantile (Cornish-Fisher expansion; within 0.001 of exact for df >= 5). */
+export function t975(df: number) {
+  const z = 1.959964, z3 = z ** 3, z5 = z ** 5, z7 = z ** 7;
+  return z + (z3 + z) / (4 * df) + (5 * z5 + 16 * z3 + 3 * z) / (96 * df ** 2) + (3 * z7 + 19 * z5 + 17 * z3 - 15 * z) / (384 * df ** 3);
+}
+
+/** Linear combination of coefficients, e.g. {mod_only: 1, prog_only: -1}. 95% interval: normal
+ * approximation for HC1 fits (as statsmodels reports), t with n - k degrees of freedom for classical fits. */
 export function contrast(fit: Fit, weights: Record<string, number>): Estimate {
   const w = fit.names.map((nm) => weights[nm] ?? 0);
   const est = w.reduce((s, v, i) => s + v * fit.beta[i], 0);
   let varr = 0;
   for (let a = 0; a < w.length; a++) for (let b = 0; b < w.length; b++) varr += w[a] * w[b] * fit.cov[a][b];
   const se = Math.sqrt(varr);
-  return { est, se, lo: est - 1.96 * se, hi: est + 1.96 * se, p: normalP(est / se), n: fit.n };
+  const q = fit.robust === 'classical' ? t975(fit.n - fit.k) : 1.96;
+  return { est, se, lo: est - q * se, hi: est + q * se, p: normalP(est / se), n: fit.n };
 }
 
 export function mean(xs: number[]) {

@@ -14,6 +14,7 @@ export interface Seat {
   prog: boolean; mod: boolean; progStrict: boolean; modStrict: boolean;
   hisp: number | null; ba: number | null;
   priorParty: string; winner: string; called: boolean; pctCounted: number | null;
+  state: string; redrawn: boolean;
 }
 
 // AK-AL is left out: the Republican's main opponent there was an independent, Bill Hill, whom the
@@ -27,6 +28,7 @@ export const seats: Seat[] = house.filter((r) => !HOUSE_EXCLUDE.has(r.code)).map
   prog: r.prog === '1', mod: r.mod === '1', progStrict: r.prog_strict === '1', modStrict: r.mod_strict === '1',
   hisp: num(r.hisp_share_acs24), ba: num(r.ba_plus_share_acs24),
   priorParty: r.prior_party, winner: r.winner_party, called: r.called === '1', pctCounted: num(r.pct_expected_vote),
+  state: r.state, redrawn: r.redrawn_2026 === '1',
 }));
 
 export const competitive = (s: Seat) => Math.abs(s.pres24) <= 15;
@@ -61,6 +63,8 @@ export const flipsBy = (fs: Faction[]) => flips.filter((s) => fs.includes(s.fact
 export const lostClose = seats.filter((s) => repAhead(s) && s.margin > -3);
 export const uncounted = seats.filter((s) => s.pctCounted !== null && s.pctCounted < 95).length;
 export const uncalled = seats.filter((s) => !s.called).length;
+export const uncountedStates = [...new Set(seats.filter((s) => s.pctCounted !== null && s.pctCounted < 95).map((s) => s.state))].sort();
+export const redrawnStates = [...new Set(seats.filter((s) => s.redrawn).map((s) => s.state))].sort();
 export const seatByCode = (code: string) => seats.find((s) => s.code === code)!;
 
 // Regressions: Democratic margin on 2024 margin, incumbency and faction flags (HC1 robust errors).
@@ -80,7 +84,12 @@ export const houseModels = {
   strictAll: modMinusProg(houseFit(seats, true)),
   strictNoOutliers: modMinusProg(houseFit(seats.filter((s) => !OUTLIERS.includes(s.code)), true)),
   strictControls: modMinusProg(houseFit(seats.filter((s) => s.hisp !== null && s.ba !== null), true, true)),
+  // the same seats without the controls, so the effect of the controls can be told from the change of sample
+  strictControlsBase: modMinusProg(houseFit(seats.filter((s) => s.hisp !== null && s.ba !== null), true)),
 };
+const houseMain = [houseModels.broadAll, houseModels.broadCompetitive, houseModels.strictAll, houseModels.strictNoOutliers, houseModels.strictControls];
+export const houseIntervalLo = Math.min(...houseMain.map((e) => e.lo));
+export const houseIntervalHi = Math.max(...houseMain.map((e) => e.hi));
 export const nStrictProg = seats.filter((s) => s.progStrict && !s.modStrict).length;
 export const nStrictMod = seats.filter((s) => s.modStrict && !s.progStrict).length;
 
@@ -150,6 +159,23 @@ export const pairSummary = summarisePairs(pairs);
 // The same, leaving out pairs where either Democrat's faction label is low-confidence.
 export const pairsLowConfidence = pairs.filter((p) => p.prog.lowConfidence || p.mod.lowConfidence);
 export const pairSummaryConfident = summarisePairs(pairs.filter((p) => !p.prog.lowConfidence && !p.mod.lowConfidence));
+// The same pairs on vote share instead of margin (Maine's governor race had a strong independent).
+export const pairSummaryConfidentShare = summarisePairs(
+  pairs.filter((p) => !p.prog.lowConfidence && !p.mod.lowConfidence).map((p) => ({ ...p, diff: p.shareDiff })));
+// How far apart a state's Senate and governor Democrats usually land when neither is progressive:
+// every progressive in the pairs ran for Senate and every moderate for governor, so office and faction
+// can't be separated within the pairs.
+export const officeGap = (() => {
+  const byState = new Map<string, Race[]>();
+  for (const r of races) byState.set(r.st, [...(byState.get(r.st) ?? []), r]);
+  const d: number[] = [];
+  for (const rs of byState.values()) {
+    const sen = rs.find((r) => r.office === 'Senate'), gov = rs.find((r) => r.office === 'Governor');
+    if (rs.length === 2 && sen && gov && !rs.some((r) => r.faction === 'progressive')) d.push(gov.margin - sen.margin);
+  }
+  const m = mean(d);
+  return { n: d.length, meanAbs: mean(d.map(Math.abs)), sd: Math.sqrt(d.reduce((s, v) => s + (v - m) ** 2, 0) / (d.length - 1)) };
+})();
 
 // Swing on faction and controls across every race with exit-poll and opponent data (classical errors).
 // The main version compares progressives with all other Democrats (moderates and mixed or unclear);
@@ -164,6 +190,9 @@ export const statewideModel = (() => {
   const prog = contrast(fit, { progressive: -1 }); // as a moderate advantage
   const officeholder = contrast(fit, { rep_officeholder: 1 });
   const vsModerate = contrast(fitOf(rows, true), { progressive: -1 });
+  // robustness: let the 2024 margin enter as a curve
+  const curvedFit = ols(rows.map((r) => r.swing), design(rows, false).map((x, i) => [...x, rows[i].pres24 ** 2]), [...names, 'pres24_sq'], 'classical');
+  const curved = contrast(curvedFit, { progressive: -1 });
   const progRows = rows.filter((r) => r.faction === 'progressive');
   const drops = progRows.map((p) => ({ st: p.st, e: contrast(fitOf(rows.filter((r) => r !== p)), { progressive: -1 }) }));
   const dropOne = {
@@ -171,7 +200,8 @@ export const statewideModel = (() => {
     loMin: Math.min(...drops.map((d) => d.e.lo)),
     zeroIn: drops.filter((d) => d.e.lo <= 0.05).map((d) => d.st),
   };
-  return { prog, officeholder, vsModerate, dropOne, n: fit.n, nProg: progRows.length,
+  return { prog, officeholder, vsModerate, curved, dropOne, n: fit.n, df: fit.n - fit.k, nProg: progRows.length,
+    nProgCompetitive: progRows.filter((r) => r.cook !== null && Math.abs(r.cook) <= 1).length,
     nMod: rows.filter((r) => r.faction === 'moderate').length, nMixed: rows.filter((r) => r.faction === 'mixed-unclear').length };
 })();
 
@@ -222,7 +252,7 @@ export const senateMoneyRows: SenateMoney[] = senateMoney
 export const senateMoneyBy = (st: string) => senateMoneyRows.find((r) => r.st === st);
 
 export interface HouseMoney {
-  code: string; dem: string; faction: Faction; rating: string; perVote: number; redToBlue: boolean; rtbDate: string; won: boolean;
+  code: string; dem: string; faction: Faction; rating: string; perVote: number; total: number; redToBlue: boolean; rtbDate: string; won: boolean;
   result: string; // won, lost, or leading / trailing while uncalled
 }
 const resultOf = (code: string, wonFlag: boolean) => {
@@ -235,12 +265,15 @@ export const houseMoneyRows: HouseMoney[] = houseMoney
   .filter((r) => !HOUSE_EXCLUDE.has(r.code) && r.challenger_or_open === '1' && HOUSE_RATINGS.includes(r.rating_bucket) && num(r.estab_per_voter) !== null)
   .map((r) => ({
     code: r.code, dem: r.dem_nominee, faction: r.faction as Faction, rating: r.rating_bucket,
-    perVote: num(r.estab_per_voter)!, redToBlue: r.red_to_blue === '1', rtbDate: r.red_to_blue_date, won: r.dem_won === '1',
+    perVote: num(r.estab_per_voter)!, total: num(r.estab_per_voter)! * (num(r.total_votes) ?? 0),
+    redToBlue: r.red_to_blue === '1', rtbDate: r.red_to_blue_date, won: r.dem_won === '1',
     result: resultOf(r.code, r.dem_won === '1'),
   }));
 export const houseMoneyMedian = (rating: string) =>
   median(houseMoneyRows.filter((r) => r.rating === rating && r.faction === 'moderate').map((r) => r.perVote))!;
 export const houseMoneyBy = (code: string) => houseMoneyRows.find((r) => r.code === code);
+export const houseMoneyMedianTotal = (rating: string) =>
+  median(houseMoneyRows.filter((r) => r.rating === rating && r.faction === 'moderate').map((r) => r.total))!;
 
 // ------------------------------------------------------------------ estimates collected for the forest plot
 
@@ -260,11 +293,12 @@ export const forest: { group: string; rows: ForestRow[] }[] = [
     own(`This page, broad factions, all ${houseModels.broadAll.n} seats`, houseModels.broadAll, ''),
     own(`This page, broad factions, ${houseModels.broadCompetitive.n} competitive seats`, houseModels.broadCompetitive, ''),
     own('This page, strict factions, all seats', houseModels.strictAll, ''),
-    own('This page, strict, without 7 Hispanic-district outliers', houseModels.strictNoOutliers, ''),
-    own('This page, strict, with Hispanic and college controls', houseModels.strictControls, ''),
+    own(`This page, strict, without ${OUTLIERS.length} Hispanic-district outliers`, houseModels.strictNoOutliers, ''),
+    own(`This page, strict, with Hispanic and college controls (${houseModels.strictControls.n} seats)`, houseModels.strictControls, ''),
   ] },
   { group: '2026 Senate and governor', rows: [
     own(`This page, ${pairSummary.n} same-ballot pairs`, pairSummary, ''),
+    own(`This page, ${pairSummaryConfidentShare.n} pairs with confident labels, vote share`, pairSummaryConfidentShare, ''),
     own(`This page, regression, progressives vs all other Democrats, ${statewideModel.n} races`, statewideModel.prog, ''),
     own('This page, same regression, progressives vs moderates only', statewideModel.vsModerate, ''),
     { label: 'CWCP, Sanders Senate endorsees on WAR', est: 8, lo: null, hi: null, own: false, note: 'About 8 points behind other Senate nominees' },
@@ -288,3 +322,14 @@ export const nobodyHelped = (() => {
   return { n: rows.length, unflagged: by('unflagged'), moderate: by('moderate'), progressive: by('progressive') + by('both') };
 })();
 export const receipts = (code: string) => num(houseMoney.find((r) => r.code === code)?.dem_receipts) ?? 0;
+
+export const STATE_NAMES: Record<string, string> = {
+  AL: 'Alabama', AK: 'Alaska', AZ: 'Arizona', AR: 'Arkansas', CA: 'California', CO: 'Colorado', CT: 'Connecticut',
+  DE: 'Delaware', FL: 'Florida', GA: 'Georgia', HI: 'Hawaii', ID: 'Idaho', IL: 'Illinois', IN: 'Indiana', IA: 'Iowa',
+  KS: 'Kansas', KY: 'Kentucky', LA: 'Louisiana', ME: 'Maine', MD: 'Maryland', MA: 'Massachusetts', MI: 'Michigan',
+  MN: 'Minnesota', MS: 'Mississippi', MO: 'Missouri', MT: 'Montana', NE: 'Nebraska', NV: 'Nevada', NH: 'New Hampshire',
+  NJ: 'New Jersey', NM: 'New Mexico', NY: 'New York', NC: 'North Carolina', ND: 'North Dakota', OH: 'Ohio',
+  OK: 'Oklahoma', OR: 'Oregon', PA: 'Pennsylvania', RI: 'Rhode Island', SC: 'South Carolina', SD: 'South Dakota',
+  TN: 'Tennessee', TX: 'Texas', UT: 'Utah', VT: 'Vermont', VA: 'Virginia', WA: 'Washington', WV: 'West Virginia',
+  WI: 'Wisconsin', WY: 'Wyoming',
+};
