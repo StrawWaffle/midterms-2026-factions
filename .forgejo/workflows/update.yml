@@ -1,0 +1,59 @@
+# Forgejo Actions version of update.yml while the StrawWaffle GitHub account is
+# hidden (deck-assistant #160): rebuild the CSVs daily, commit them, then build
+# and deploy (a push made with the job's token doesn't start site.yml).
+name: Update
+on:
+  schedule:
+    - cron: "0 7 * * *"   # daily, 07:00 UTC
+  workflow_dispatch:
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: docker
+    # node:22-bookworm (the runner default) has Debian's Python 3.11; the pipeline is stdlib only.
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        with:
+          path: pipeline/cache
+          key: pipeline-cache-${{ github.run_id }}
+          restore-keys: pipeline-cache-
+      - name: Rebuild CSVs
+        run: python3 -I pipeline/update.py
+      - name: Commit and push changes
+        id: commit
+        if: ${{ !cancelled() }}
+        run: |
+          if git diff --quiet -- public/data; then
+            echo "No data changes."; echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git config user.name "StrawWaffle"
+          git config user.email "355859478+StrawWaffle@users.noreply.github.com"
+          git add public/data
+          git commit -m "Update election data $(date -u +%Y-%m-%d)"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: update
+    if: ${{ needs.update.outputs.changed == 'true' }}
+    runs-on: docker
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: npm ci
+      - run: npm run build
+      - name: Deploy to strawwaffle.dev (oracle-vps)
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy && chmod 600 ~/.ssh/deploy
+          printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          tar -czf - -C dist . | ssh -i ~/.ssh/deploy -o IdentitiesOnly=yes -o BatchMode=yes ubuntu@10.99.99.1 deploy midterms-2026-factions
