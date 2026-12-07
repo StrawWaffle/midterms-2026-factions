@@ -1,5 +1,5 @@
 # Forgejo Actions version of update.yml while the StrawWaffle GitHub account is
-# hidden (deck-assistant #160): rebuild the CSVs daily, commit them, then build
+# hidden: rebuild the CSVs daily, commit them, then build
 # and deploy (a push made with the job's token doesn't start site.yml).
 name: Update
 on:
@@ -48,7 +48,7 @@ jobs:
           ref: main
       - run: npm ci
       - run: npm run build
-      - name: Deploy to strawwaffle.dev (oracle-vps)
+      - name: Deploy to strawwaffle.dev
         env:
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
           DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}

@@ -1,5 +1,5 @@
-# Forgejo Actions (HomeServer runner) while the StrawWaffle GitHub account is
-# hidden (deck-assistant #160). Builds the site and uploads it to oracle-vps,
+# Forgejo Actions while the StrawWaffle GitHub account is hidden. Builds the
+# site and uploads it to the static host,
 # which serves strawwaffle.dev. Forgejo ignores .github/workflows when this
 # folder exists; those stay as they are for GitHub.
 name: Site
@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
       - run: npm ci
       - run: npm run build
-      - name: Deploy to strawwaffle.dev (oracle-vps)
+      - name: Deploy to strawwaffle.dev
         env:
           DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
           DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
