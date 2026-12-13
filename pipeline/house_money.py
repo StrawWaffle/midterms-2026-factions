@@ -104,7 +104,7 @@ def load_ie(paths, office="H"):
 def load_pas2(paths):
     cols = ("CMTE_ID AMNDT_IND RPT_TP TRANSACTION_PGI IMAGE_NUM TRANSACTION_TP ENTITY_TP NAME CITY STATE ZIP_CODE EMPLOYER "
             "OCCUPATION TRANSACTION_DT TRANSACTION_AMT OTHER_ID CAND_ID TRAN_ID FILE_NUM MEMO_CD MEMO_TEXT SUB_ID").split()
-    for l in fec.lines(paths, "pas226"):
+    for l in fec.pas2_lines(paths):
         f = l.rstrip("\n").split("|")
         if f[0] not in (DCCC, NRCC):  # only the two party committees are used
             continue

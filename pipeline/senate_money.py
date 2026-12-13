@@ -173,7 +173,7 @@ def build(races, infob, paths, prev_rows=()):
     coord = collections.defaultdict(float)
     direct = collections.defaultdict(float)
     coord_max = ""
-    for l in fec.lines(paths, "pas226"):
+    for l in fec.pas2_lines(paths):
         f = l.rstrip("\n").split("|")
         if f[5] == "24C":
             coord[f[16]] += float(f[14] or 0)

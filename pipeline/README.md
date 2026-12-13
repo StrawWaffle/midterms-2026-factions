@@ -93,6 +93,7 @@ These do not change, and are copied or derived once from the research folders:
 | `house_money/nominee_fec_ids.csv` | Nominee-to-FEC-candidate-ID matches |
 | `house_money/dccc_red_to_blue.csv`, `dccc_frontline.csv`, `house_ratings_final.csv` | DCCC program lists and final ratings |
 | `overrides.csv` | Manual corrections applied to the finished CSVs |
+| `fec_postgeneral_coord.csv` | Party coordinated spending (Schedule F) from the DCCC, DSCC, NRCC and NRSC post-general reports (Oct 15 to Nov 23, 2026), read from the raw filings by `postgeneral_coord.py`. `fec.pas2_lines()` adds these rows after pas226, and skips a committee once its 24C lines in pas226 reach the report's coverage start, so nothing is counted twice when the FEC adds the reports to its bulk files. Rerun `python -I pipeline/postgeneral_coord.py` if a committee amends one of these reports. |
 
 ## Running locally
 
